@@ -1,0 +1,42 @@
+{
+ "updated": "2026-12-22T16:46:38+01:00",
+ "code_version": "v39",
+ "live": [
+  {
+   "list": "2026Q1",
+   "paper": true,
+   "bought": "2026-05-18",
+   "until": "2026-08-17",
+   "status": "closed",
+   "fund": -0.0142,
+   "spy": 0.0518,
+   "bench5050": 0.0725
+  },
+  {
+   "list": "2026Q2",
+   "paper": true,
+   "bought": "2026-08-17",
+   "until": "2026-11-17",
+   "status": "closed",
+   "fund": -0.1933,
+   "spy": -0.0463,
+   "bench5050": -0.0745
+  },
+  {
+   "list": "2026Q3",
+   "paper": false,
+   "bought": "2026-11-17",
+   "until": "2026-12-22",
+   "status": "running",
+   "fund": 0.0974,
+   "spy": -0.0108,
+   "bench5050": -0.0138
+  }
+ ],
+ "live_cum": {
+  "since": "2026-11-17",
+  "fund": 0.0974,
+  "spy": -0.0108,
+  "bench5050": -0.0138
+ }
+}
